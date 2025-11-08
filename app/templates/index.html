@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8"/>
+    <title>Contact Form</title>
+  </head>
+  <body>
+    <h1>Contact Form</h1>
+    <form method="post">
+      <input name="name" placeholder="Name" required><br>
+      <input name="email" placeholder="Email"><br>
+      <textarea name="message" placeholder="Message"></textarea><br>
+      <button type="submit">Send</button>
+    </form>
+
+    <h2>Saved messages</h2>
+    <ul>
+      {% for r in rows %}
+        <li><strong>{{r[0]}}</strong> ({{r[1]}}): {{r[2]}}</li>
+      {% endfor %}
+    </ul>
+  </body>
+</html>
